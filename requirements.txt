@@ -1,1 +1,16 @@
-nbstripout
+# Model, data processing, and visualization
+torch>=2.9,<3
+numpy>=2.3,<3
+pandas>=2.3,<4
+scikit-learn>=1.7,<2
+matplotlib>=3.10,<4
+tqdm>=4.67,<5
+
+# Jupyter kernel and notebook execution
+ipykernel>=6.30,<8
+ipywidgets>=8.1,<9
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+
+# Keep the existing notebook output filter
+nbstripout>=0.9,<1
